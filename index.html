@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 5 - Forms and Validation | Yerassyl Alimbek</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header text-white text-center py-3 mb-4">
+    <h1>Assignment 5: Forms and Validation</h1>
+    <p class="lead">By Yerassyl Alimbek</p>
+  </header>
+
+  <main class="container my-4">
+
+    <!-- Part 1: Basic HTML Forms -->
+    <section id="part1">
+      <h2 class="text-success mb-3">Part 1: Basic HTML Forms</h2>
+
+      <!-- Task 0: Simple Contact Form -->
+      <div class="mb-5">
+        <h4>Task 0: Simple Contact Form</h4>
+        <form id="contactForm">
+          <div class="mb-3">
+            <label for="name" class="form-label">Name:</label>
+            <input type="text" id="name" name="name" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email:</label>
+            <input type="email" id="email" name="email" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message:</label>
+            <textarea id="message" name="message" class="form-control" rows="3" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-success">Submit</button>
+        </form>
+      </div>
+
+      <!-- Task 1: Form with HTML5 Validation -->
+      <div class="mb-5">
+        <h4>Task 1: Form Validation</h4>
+        <form id="html5Form">
+          <div class="mb-3">
+            <label for="name2" class="form-label">Name:</label>
+            <input type="text" id="name2" name="name2" class="form-control" required maxlength="30">
+          </div>
+          <div class="mb-3">
+            <label for="email2" class="form-label">Email:</label>
+            <input type="email" id="email2" name="email2" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label for="message2" class="form-label">Message:</label>
+            <textarea id="message2" name="message2" class="form-control" required minlength="5"></textarea>
+          </div>
+          <button type="submit" class="btn btn-success">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Part 2: Bootstrap Forms -->
+    <section id="part2">
+      <h2 class="text-primary mb-3">Part 2: Bootstrap Forms</h2>
+
+      <!-- Task 2: Bootstrap Form Styling -->
+      <div class="mb-5">
+        <h4>Task 2: Bootstrap Form Styling</h4>
+        <form id="bootstrapForm" class="row g-3">
+          <div class="col-md-6">
+            <label for="bName" class="form-label">Name</label>
+            <input type="text" class="form-control" id="bName" placeholder="Enter your full name" required>
+          </div>
+          <div class="col-md-6">
+            <label for="bEmail" class="form-label">Email</label>
+            <input type="email" class="form-control" id="bEmail" placeholder="example@mail.com" required>
+          </div>
+          <div class="col-12">
+            <label for="bMessage" class="form-label">Message</label>
+            <textarea class="form-control" id="bMessage" rows="3" placeholder="Your message..." required></textarea>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Task 3: Bootstrap Validation Styles -->
+      <div class="mb-5">
+        <h4>Task 3: Bootstrap Validation Styles</h4>
+        <form id="validationForm" class="row g-3 needs-validation" novalidate>
+          <div class="col-md-6">
+            <label for="valName" class="form-label">Name</label>
+            <input type="text" class="form-control" id="valName" required>
+            <div class="valid-feedback">Looks good!</div>
+            <div class="invalid-feedback">Name is required.</div>
+          </div>
+          <div class="col-md-6">
+            <label for="valEmail" class="form-label">Email</label>
+            <input type="email" class="form-control" id="valEmail" required>
+            <div class="valid-feedback">Valid email!</div>
+            <div class="invalid-feedback">Please provide a valid email address.</div>
+          </div>
+          <div class="col-12">
+            <label for="valMsg" class="form-label">Message</label>
+            <textarea class="form-control" id="valMsg" required></textarea>
+            <div class="valid-feedback">Nice message!</div>
+            <div class="invalid-feedback">Message cannot be empty.</div>
+          </div>
+          <div class="col-12">
+            <button class="btn btn-primary" type="submit">Validate</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===================== Part 3: Advanced Form Project ===================== -->
+    <section id="part3">
+      <h2 class="text-primary mb-3">Part 3: Advanced Registration Form</h2>
+
+      <form id="registerForm" class="row g-3 needs-validation" novalidate>
+        <div class="col-md-6">
+          <label for="firstName" class="form-label">First Name</label>
+          <input type="text" class="form-control" id="firstName" required>
+          <div class="invalid-feedback">Please enter your first name.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="lastName" class="form-label">Last Name</label>
+          <input type="text" class="form-control" id="lastName" required>
+          <div class="invalid-feedback">Please enter your last name.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="regEmail" class="form-label">Email</label>
+          <input type="email" class="form-control" id="regEmail" required>
+          <div class="invalid-feedback">Please provide a valid email.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" class="form-control" id="password" minlength="6" required>
+          <div class="invalid-feedback">Password must be at least 6 characters long.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="confirmPassword" class="form-label">Confirm Password</label>
+          <input type="password" class="form-control" id="confirmPassword" required>
+          <div class="invalid-feedback">Passwords must match.</div>
+        </div>
+
+        <div class="col-md-6">
+          <label class="form-label d-block">Gender</label>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="male" required>
+            <label class="form-check-label" for="male">Male</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="gender" id="female" required>
+            <label class="form-check-label" for="female">Female</label>
+          </div>
+        </div>
+
+        <div class="col-md-12">
+          <label class="form-label">Hobbies</label><br>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" id="hobby1">
+            <label class="form-check-label" for="hobby1">Reading</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" id="hobby2">
+            <label class="form-check-label" for="hobby2">Traveling</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="checkbox" id="hobby3">
+            <label class="form-check-label" for="hobby3">Sports</label>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <label for="country" class="form-label">Country</label>
+          <select class="form-select" id="country" required>
+            <option selected disabled value="">Choose...</option>
+            <option>Kazakhstan</option>
+            <option>USA</option>
+            <option>Japan</option>
+            <option>Germany</option>
+          </select>
+          <div class="invalid-feedback">Please select a country.</div>
+        </div>
+
+        <div class="col-12">
+          <button class="btn btn-success" type="submit">Submit</button>
+          <button class="btn btn-secondary" type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer text-center text-white py-3 mt-4">
+    <p>© 2025 Yerassyl Alimbek</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS: Validation + Popups -->
+  <!-- <script>
+    // Helper function to show alert
+    function showPopup(formName) {
+      alert(formName + " submitted successfully!");
+    }
+
+    // Attach event to every form
+    const forms = document.querySelectorAll('form');
+    forms.forEach(form => {
+      form.addEventListener('submit', e => {
+        e.preventDefault(); // Prevent page reload
+
+        // For password confirmation (only registration form)
+        const password = form.querySelector('#password');
+        const confirm = form.querySelector('#confirmPassword');
+        if (password && confirm) {
+          if (password.value !== confirm.value) {
+            confirm.setCustomValidity('Passwords do not match');
+          } else {
+            confirm.setCustomValidity('');
+          }
+        }
+
+        if (form.checkValidity()) {
+          form.classList.add('was-validated');
+          // Show popup with form name
+          if (form.id === 'contactForm') showPopup('Contact Form');
+          else if (form.id === 'html5Form') showPopup('HTML5 Validation Form');
+          else if (form.id === 'bootstrapForm') showPopup('Bootstrap Styled Form');
+          else if (form.id === 'validationForm') showPopup('Bootstrap Validation Form');
+          else if (form.id === 'registerForm') showPopup('Registration Form');
+          form.reset(); // Reset after submission
+          form.classList.remove('was-validated');
+        } else {
+          form.classList.add('was-validated');
+        }
+      });
+    });
+  </script> -->
+
+  <!-- Simple JS to handle form submission -->
+  <script>
+    // Simplified popup alert for form submission
+    function showPopup(formId) {
+      alert(formId + " submitted successfully!");
+    }
+
+    // Attach event listener to forms
+    const forms = document.querySelectorAll('form');
+    forms.forEach(form => {
+      form.addEventListener('submit', function(e) {
+        e.preventDefault(); // Prevent page reload
+
+        // Show alert based on form ID
+        showPopup(form.id);
+
+        // Optionally reset the form
+        form.reset();
+      });
+    });
+  </script>
+</body>
+</html>
